@@ -31,5 +31,6 @@
     <file alias="Icons/Z.png">Resource/Icons/Z.png</file>
     <file alias="Fonts/Inter.ttf">Resource/Fonts/Inter.ttf</file>
     <file alias="Fonts/SpaceGrotesk.ttf">Resource/Fonts/SpaceGrotesk.ttf</file>
+    <file alias="Fonts/Zurich.otf">Resource/Fonts/Zurich.otf</file>
   </qresource>
 </RCC>
